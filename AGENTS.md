@@ -14,4 +14,3 @@ Single Solid 2 + Vite app. UI source lives in app/; Vite config and local server
 - Keep changes and documentation concise. Do not add tests or stories unless requested.
 - Check changes with type-check, lint, build, and relevant real app flows.
 - This app uses Solid 2: import rendering from @solidjs/web and return cleanup from onSettled.
-- Korean responses to the user must use polite language.
